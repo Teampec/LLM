@@ -1,0 +1,6 @@
+{
+  "name": "College Management System – CMS V1",
+  "description": "Enterprise university ERP and college management platform featuring role-based HOD, Faculty, and Student portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
